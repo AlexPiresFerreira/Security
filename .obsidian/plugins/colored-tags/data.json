@@ -443,7 +443,10 @@
     "cis-controls": 426,
     "red-team": 427,
     "blue-team": 428,
-    "gestao-de-riscos": 429
+    "gestao-de-riscos": 429,
+    "sgsi": 430,
+    "iso27001": 431,
+    "cobit": 432
   },
   "_version": 3
 }
