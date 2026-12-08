@@ -569,7 +569,19 @@
     "ssl-tls": 550,
     "certificados-digitais": 551,
     "openssl": 552,
-    "keytool": 553
+    "keytool": 553,
+    "certificacao": 554,
+    "ec-council": 555,
+    "modulo-07": 556,
+    "trojans": 557,
+    "controle-de-acesso": 558,
+    "vulnerabilidade": 559,
+    "ale-sle-aro": 560,
+    "pci-dss": 561,
+    "nist-csf": 562,
+    "mitre-attck": 563,
+    "mtia": 564,
+    "purple-team": 565
   },
   "_version": 3
 }
