@@ -22,12 +22,11 @@ data: 2026-12-08
 
 ```mermaid
 flowchart TD
-    A[Ecossistema IoT e OT / ICS] --&gt; B[IoT<br />Sensores, Cameras, Wearables, Firmware, RF/BLE/Zigbee]
-    A --&gt; C[OT / ICS / SCADA<br />PLC, RTU, HMI, Modbus, DNP3, Profinet]
-    B --&gt; D[Desafios Comuns<br />Recursos Limitados, Dificuldade de Patch, Impacto Fisico/Seguranca]
-    C --&gt; E[Segmentacao e Controles<br />DMZ Industrial, Firewall, Monitoramento Passivo]
-
-````
+    A["Ecossistema IoT e OT / ICS"] --> B["IoT<br/>Sensores, Câmeras, Wearables, Firmware, RF/BLE/Zigbee"]
+    A --> C["OT / ICS / SCADA<br/>PLC, RTU, HMI, Modbus, DNP3, Profinet"]
+    B --> D["Desafios Comuns<br/>Recursos Limitados, Dificuldade de Patch, Impacto Físico/Segurança"]
+    C --> E["Segmentação e Controles<br/>DMZ Industrial, Firewall, Monitoramento Passivo"]
+```
 
 ## **Conteúdo Consolidado**
 

@@ -22,11 +22,10 @@ data: 2026-12-08
 
 ```mermaid
 flowchart TD
-    A[DoS vs. DDoS] --&gt; B[DoS: Uma Origem<br />Exaustao de CPU, Memoria, Conexoes ou Banda]
-    A --&gt; C[DDoS: Multiplas Origens / Botnet<br />Volumetrico, Protocolo, Aplicacao]
-    C --&gt; D[Amplificacao e Reflexao<br />DNS, NTP, SSDP, Memcached com IP Spoofado]
-
-````
+    A["DoS vs. DDoS"] --> B["DoS: Uma Origem<br/>Exaustão de CPU, Memória, Conexões ou Banda"]
+    A --> C["DDoS: Múltiplas Origens / Botnet<br/>Volumétrico, Protocolo, Aplicação"]
+    C --> D["Amplificação e Reflexão<br/>DNS, NTP, SSDP, Memcached com IP Spoofado"]
+```
 
 ## **Conteúdo Consolidado**
 

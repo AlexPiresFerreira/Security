@@ -26,12 +26,11 @@ data: 2026-12-08
 
 ```mermaid
 flowchart TD
-    A[Entrada do Usuario Nao Confiavel<br />Parametros, Headers, Cookies, JSON/XML, Uploads] --&gt; B{Contexto de Processamento}
-    B --&gt;|Banco de Dados| C[SQL Injection<br />In-band, Blind Boolean/Time, Out-of-band]
-    B --&gt;|Navegador / DOM| D[XSS e CSRF<br />Reflected, Stored, DOM-based / Forged Requests]
-    B --&gt;|Acesso a Recursos e Objetos| E[IDOR / Broken Access Control / SSRF<br />Acesso Indevido ou Requisicoes Internas]
-
-````
+    A["Entrada do Usuário Não Confiável<br/>Parâmetros, Headers, Cookies, JSON/XML, Uploads"] --> B{"Contexto de Processamento"}
+    B -->|"Banco de Dados"| C["SQL Injection<br/>In-band, Blind Boolean/Time, Out-of-band"]
+    B -->|"Navegador / DOM"| D["XSS e CSRF<br/>Reflected, Stored, DOM-based / Forged Requests"]
+    B -->|"Acesso a Recursos e Objetos"| E["IDOR / Broken Access Control / SSRF<br/>Acesso Indevido ou Requisições Internas"]
+```
 
 ## **Conteúdo Consolidado**
 

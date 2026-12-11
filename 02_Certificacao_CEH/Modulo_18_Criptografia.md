@@ -27,11 +27,10 @@ data: 2026-12-08
 
 ```mermaid
 flowchart LR
-    A[Criptografia Simetrica<br />Mesma Chave: AES, DES, 3DES, RC4] --&gt; D[Confidencialidade e Integridade]
-    B[Criptografia Assimetrica<br />Chave Publica e Privada: RSA, ECC, DH] --&gt; E[Troca de Chaves, Assinatura Digital, PKI]
-    C[Funcoes de Hash<br />Tamanho Fixo Unidirecional: SHA-256, SHA-3, MD5, SHA-1] --&gt; F[Integridade e Verificacao]
-
-````
+    A["Criptografia Simétrica<br/>Mesma Chave: AES, DES, 3DES, RC4"] --> D["Confidencialidade e Integridade"]
+    B["Criptografia Assimétrica<br/>Chave Pública e Privada: RSA, ECC, DH"] --> E["Troca de Chaves, Assinatura Digital, PKI"]
+    C["Funções de Hash<br/>Tamanho Fixo Unidirecional: SHA-256, SHA-3, MD5, SHA-1"] --> F["Integridade e Verificação"]
+```
 
 ## **Conteúdo Consolidado**
 

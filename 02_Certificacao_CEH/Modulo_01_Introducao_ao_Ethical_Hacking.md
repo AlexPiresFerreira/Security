@@ -22,12 +22,11 @@ data: 2026-12-08
 
 ```mermaid
 flowchart TD
-    A[Autorizacao Formal / RoE / Escopo] --&gt; B[Tríade CIA + IAAA]
-    B --&gt; C[Gestao de Risco, Ameaças e Vulnerabilidades]
-    C --&gt; D[Defesa em Profundidade + Frameworks<br />CIS, NIST CSF, MITRE ATT&amp;CK, Kill Chain]
-    D --&gt; E[Conformidade Legal e Normativa<br />LGPD, Crimes Cibernéticos, PCI-DSS, SOX]
-
-````
+    A["Autorização Formal / RoE / Escopo"] --> B["Tríade CIA + IAAA"]
+    B --> C["Gestão de Risco, Ameaças e Vulnerabilidades"]
+    C --> D["Defesa em Profundidade + Frameworks<br/>CIS, NIST CSF, MITRE ATT&CK, Kill Chain"]
+    D --> E["Conformidade Legal e Normativa<br/>LGPD, Crimes Cibernéticos, PCI-DSS, SOX"]
+```
 
 ## **Conteúdo Consolidado**
 

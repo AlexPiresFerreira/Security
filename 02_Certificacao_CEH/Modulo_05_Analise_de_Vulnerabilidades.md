@@ -23,11 +23,10 @@ data: 2026-12-08
 
 ```mermaid
 flowchart TD
-    A[Identificacao de Ativos e Versoes] --&gt; B[Varredura e Deteccao de Falhas<br />Vulnerability Scanners / Templates / Nuclei]
-    B --&gt; C[Classificacao e Priorizacao<br />CWE, CVE, CVSS, Criticidade do Ativo, Falsos Positivos]
-    C --&gt; D[Remediacao / Patch / Mitigacao<br />Reavaliacao e Verificacao Pos-Correcao]
-
-````
+    A["Identificação de Ativos e Versões"] --> B["Varredura e Detecção de Falhas<br/>Vulnerability Scanners / Templates / Nuclei"]
+    B --> C["Classificação e Priorização<br/>CWE, CVE, CVSS, Criticidade do Ativo, Falsos Positivos"]
+    C --> D["Remediação / Patch / Mitigação<br/>Reavaliação e Verificação Pós-Correção"]
+```
 
 ## **Conteúdo Consolidado**
 

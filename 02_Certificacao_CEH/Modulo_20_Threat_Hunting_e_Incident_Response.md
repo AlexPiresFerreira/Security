@@ -23,11 +23,10 @@ data: 2026-12-08
 
 ```mermaid
 flowchart LR
-    A[Preparation<br />Politicas, Playbooks, SIEM, EDR, Equipe] --&gt; B[Detection &amp; Analysis<br />Triagem, Logs, IOCs, Escopo]
-    B --&gt; C[Containment, Eradication &amp; Recovery<br />Isolar, Remover Persistencia, Restaurar e Validar]
-    C --&gt; D[Post-Incident / Lessons Learned<br />Relatorio, Root Cause, Melhorias]
-
-````
+    A["Preparation<br/>Políticas, Playbooks, SIEM, EDR, Equipe"] --> B["Detection & Analysis<br/>Triagem, Logs, IOCs, Escopo"]
+    B --> C["Containment, Eradication & Recovery<br/>Isolar, Remover Persistência, Restaurar e Validar"]
+    C --> D["Post-Incident / Lessons Learned<br/>Relatório, Root Cause, Melhorias"]
+```
 
 ## **Conteúdo Consolidado**
 

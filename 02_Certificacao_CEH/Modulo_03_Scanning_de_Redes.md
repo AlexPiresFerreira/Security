@@ -18,19 +18,17 @@ data: 2026-12-08
 ---
 
 # Módulo 03 — Scanning Networks
-
 ```mermaid
 flowchart TD
-    A[Host Discovery / Ping Sweep<br />ICMP Echo, TCP SYN/ACK, ARP Scan] --&gt; B[Port Scanning<br />TCP Connect, SYN Stealth, FIN/XMAS/NULL, UDP]
-    B --&gt; C[Service &amp; Version Detection<br />Banners e Fingerprinting de Aplicacao]
-    C --&gt; D[OS Fingerprinting<br />TTL, Window Size, TCP/IP Stack]
-    D --&gt; E[Network Topology Mapping<br />Traceroute ICMP / TCP / UDP]
-
-````
+    A["Host Discovery / Ping Sweep<br/>ICMP Echo, TCP SYN/ACK, ARP Scan"] --> B["Port Scanning<br/>TCP Connect, SYN Stealth, FIN/XMAS/NULL, UDP"]
+    B --> C["Service & Version Detection<br/>Banners e Fingerprinting de Aplicação"]
+    C --> D["OS Fingerprinting<br/>TTL, Window Size, TCP/IP Stack"]
+    D --> E["Network Topology Mapping<br/>Traceroute ICMP / TCP / UDP"]
+```
 
 ## **Conteúdo Consolidado**
 
-- **Descoberta de Hosts, Tipos de Scan, Nmap e NSE:** ![[Port_Scanning_Nmap_e_NSE]]
+- **Descoberta de Hosts, Tipos de Scan, Nmap e NSE:** ![[Nmap_e_NSE_Scripting_Engine|Nmap]]
 
 > [!warning] Foco de Prova CEH
 

@@ -24,14 +24,13 @@ data: 2026-12-08
 
 ```mermaid
 flowchart TD
-    A[Modelos de Servico em Nuvem] --&gt; B[IaaS<br />VMs, Rede, Storage: Cliente gerencia SO/Apps/Dados]
-    A --&gt; C[PaaS<br />Runtime/Plataforma: Provedor gerencia infra/SO, Cliente gerencia Codigo/Dados]
-    A --&gt; D[SaaS<br />Software Pronto: Provedor gerencia quase tudo, Cliente gerencia Usuarios/Dados]
-    B --&gt; E[Modelo de Responsabilidade Compartilhada]
-    C --&gt; E
-    D --&gt; E
-
-````
+    A["Modelos de Serviço em Nuvem"] --> B["IaaS<br/>VMs, Rede, Storage: Cliente gerencia SO/Apps/Dados"]
+    A --> C["PaaS<br/>Runtime/Plataforma: Provedor gerencia infra/SO, Cliente gerencia Código/Dados"]
+    A --> D["SaaS<br/>Software Pronto: Provedor gerencia quase tudo, Cliente gerencia Usuários/Dados"]
+    B --> E["Modelo de Responsabilidade Compartilhada"]
+    C --> E
+    D --> E
+```
 
 ## **Conteúdo Consolidado**
 

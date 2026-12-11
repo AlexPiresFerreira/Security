@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "8c2e212eb754dc56",
+        "id": "b16de60327935d61",
         "type": "tabs",
         "children": [
           {
-            "id": "cf011aaa44fbc081",
+            "id": "c3e457e25977932c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03_Conhecimento/01_Governanca_Compliance_e_Metodologias/Glossario_Certificacoes_e_Recursos.md",
+                "file": "00_Inbox/00_Caixa_de_Entrada.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Glossario_Certificacoes_e_Recursos"
+              "title": "00_Caixa_de_Entrada"
             }
           }
         ]
@@ -195,29 +195,25 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "cf011aaa44fbc081",
+  "active": "c3e457e25977932c",
   "lastOpenFiles": [
-    "03_Conhecimento/01_Governanca_Compliance_e_Metodologias/Legislacao_e_Direito_Digital_Brasil.md",
-    "03_Conhecimento/01_Governanca_Compliance_e_Metodologias/Glossario_Certificacoes_e_Recursos.md",
-    "03_Conhecimento/01_Governanca_Compliance_e_Metodologias/Metodologias_Pentest_e_Ethical_Hacking.md",
-    "03_Conhecimento/01_Governanca_Compliance_e_Metodologias/Frameworks_Seguranca_CIS_NIST_MITRE_KillChain.md",
-    "03_Conhecimento/01_Governanca_Compliance_e_Metodologias/Defesa_em_Profundidade_e_Compliance.md",
-    "03_Conhecimento/01_Governanca_Compliance_e_Metodologias/Risco_Vulnerabilidades_CWE_e_CVE.md",
-    "03_Conhecimento/01_Governanca_Compliance_e_Metodologias/Triade_CIA_e_IAAA.md",
+    "00_Archive/00_Arquivo_Morto_Notas_Brutas.md",
+    "00_Inbox/00_Caixa_de_Entrada.md",
+    "02_Certificacao_CEH/00_CEH_Master_Index.md",
+    "03_Conhecimento/04_Web_App_Pentest_e_APIs/HTTP_Status_Codes_e_Anatomia_URL.md",
+    "02_Certificacao_CEH/Modulo_13_Hacking_Web_Servers.md",
+    "00_Index_Consolidado.md",
+    "Não confirmado 461456.crdownload",
     "02_Certificacao_CEH/Modulo_20_Threat_Hunting_e_Incident_Response.md",
-    "03_Conhecimento/01_Governanca_Compliance_e_Metodologias",
-    "03_Conhecimento",
     "02_Certificacao_CEH/Modulo_19_Cloud_Computing.md",
     "02_Certificacao_CEH/Modulo_18_Criptografia.md",
     "02_Certificacao_CEH/Modulo_17_Hacking_IoT_e_OT.md",
     "02_Certificacao_CEH/Modulo_16_Hacking_Mobile_Platforms.md",
     "02_Certificacao_CEH/Modulo_15_Wireless_Network_Hacking.md",
     "02_Certificacao_CEH/Modulo_14_Hacking_Web_Applications.md",
-    "02_Certificacao_CEH/Modulo_13_Hacking_Web_Servers.md",
     "02_Certificacao_CEH/Modulo_12_Evading_IDS_Firewalls_e_Honeypots.md",
     "02_Certificacao_CEH/Modulo_11_Session_Hijacking.md",
-    "02_Certificacao_CEH/Modulo_01_Introducao_ao_Ethical_Hacking.md",
-    "02_Certificacao_CEH/00_CEH_Master_Index.md",
+    "URL_HTTP_Status_Codes_e_Session_Hijacking.md",
     "02_Certificacao_CEH/Modulo_10_Denial_of_Service.md",
     "02_Certificacao_CEH/Modulo_09_Social_Engineering.md",
     "02_Certificacao_CEH/Modulo_08_Sniffing.md",
@@ -225,6 +221,16 @@
     "02_Certificacao_CEH/Modulo_06_System_Hacking.md",
     "02_Certificacao_CEH/Modulo_05_Analise_de_Vulnerabilidades.md",
     "02_Certificacao_CEH/Modulo_04_Enumeracao.md",
+    "02_Certificacao_CEH/Modulo_03_Scanning_de_Redes.md",
+    "02_Certificacao_CEH/Modulo_02_Footprinting_e_Reconhecimento.md",
+    "02_Certificacao_CEH/Modulo_01_Introducao_ao_Ethical_Hacking.md",
+    "03_Conhecimento/06_Ferramentas_Ofensivas_IR_e_Labs",
+    "03_Conhecimento/05_Sistemas_Infraestrutura_e_Redes_Avancadas",
+    "03_Conhecimento/04_Web_App_Pentest_e_APIs",
+    "03_Conhecimento/03_Redes_e_Enumeracao",
+    "03_Conhecimento/02_Criptografia_e_PKI",
+    "03_Conhecimento/01_Governanca_Compliance_e_Metodologias",
+    "03_Conhecimento",
     "02_Certificacao_CEH",
     "015 - Criptografia/attachments/Pasted image 20261207151435.png",
     "015 - Criptografia/attachments/Pasted image 20261207150802.png",
@@ -237,12 +243,6 @@
     "015 - Criptografia/attachments/Pasted image 20261207145644.png",
     "015 - Criptografia/attachments/Pasted image 20261207145616.png",
     "015 - Criptografia/attachments",
-    "015 - Criptografia",
-    "00_Archive",
-    "01_Governanca_Compliance_e_Metodologias",
-    "00_Inbox",
-    "01_Zettelkasten_Conhecimento/01_Governanca_Compliance_e_Metodologias",
-    "01_Zettelkasten_Conhecimento",
     "Sem título.canvas",
     "Sem título 1.canvas"
   ]

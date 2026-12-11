@@ -23,11 +23,10 @@ data: 2026-12-08
 
 ```mermaid
 flowchart LR
-    A[Reconhecimento 802.11<br />SSID, BSSID, Canal, Criptografia, Clientes] --&gt; B[Ataques Comuns Wi-Fi<br />Rogue AP / Evil Twin, Deauth, Captura Handshake / PMKID]
-    B --&gt; C[Cracking e Exploracao<br />Dicionario / Brute Force Offline]
-    C --&gt; D[Defesa Sem Fio<br />WPA3, 802.1X / EAP, WIDS/WIPS, Isolamento de Rede]
-
-````
+    A["Reconhecimento 802.11<br/>SSID, BSSID, Canal, Criptografia, Clientes"] --> B["Ataques Comuns Wi-Fi<br/>Rogue AP / Evil Twin, Deauth, Captura Handshake / PMKID"]
+    B --> C["Cracking e Exploração<br/>Dicionário / Brute Force Offline"]
+    C --> D["Defesa Sem Fio<br/>WPA3, 802.1X / EAP, WIDS/WIPS, Isolamento de Rede"]
+```
 
 ## **Conteúdo Consolidado**
 

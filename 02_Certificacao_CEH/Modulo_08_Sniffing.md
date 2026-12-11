@@ -23,12 +23,11 @@ data: 2026-12-08
 
 ```mermaid
 flowchart TD
-    A[Modo da Interface de Rede] --&gt; B[Non-promiscuous<br />Aceita apenas frames do proprio MAC / broadcast / multicast]
-    A --&gt; C[Promiscuous Mode<br />Captura todos os frames recebidos no segmento de rede]
-    C --&gt; D[Ataques em Rede Comutada<br />ARP Spoofing / Poisoning, MAC Flooding, DHCP Spoofing]
-    D --&gt; E[Man-in-the-Middle MITM<br />Interceptacao ou Alteracao de Trafego]
-
-````
+    A["Modo da Interface de Rede"] --> B["Non-promiscuous<br/>Aceita apenas frames do próprio MAC / broadcast / multicast"]
+    A --> C["Promiscuous Mode<br/>Captura todos os frames recebidos no segmento de rede"]
+    C --> D["Ataques em Rede Comutada<br/>ARP Spoofing / Poisoning, MAC Flooding, DHCP Spoofing"]
+    D --> E["Man-in-the-Middle MITM<br/>Interceptação ou Alteração de Tráfego"]
+```
 
 ## **Conteúdo Consolidado**
 

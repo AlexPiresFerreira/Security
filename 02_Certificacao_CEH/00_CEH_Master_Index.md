@@ -25,11 +25,10 @@ Este é o **centro único de estudos para o exame CEH (Certified Ethical Hacker 
 
 ```mermaid
 flowchart LR
-    A["02_Certificacao_CEH<br />20 Módulos + Foco de Prova"] --&gt;|Embeds e Links| B["03_Conhecimento<br />Notas Atômicas Consolidadas"]
-    B --&gt;|Referência Prática| C["04_Laboratorios_e_Praticas<br />Labs, MTIA, CTF e Setup"]
-    A --&gt; D["Aprovação CEH<br />Portas, Ferramentas, Sinônimos e Defesas"]
-
-````
+    A["02_Certificacao_CEH<br/>20 Módulos + Foco de Prova"] -->|"Embeds e Links"| B["03_Conhecimento<br/>Notas Atômicas Consolidadas"]
+    B -->|"Referência Prática"| C["04_Laboratorios_e_Praticas<br/>Labs, MTIA, CTF e Setup"]
+    A --> D["Aprovação CEH<br/>Portas, Ferramentas, Sinônimos e Defesas"]
+```
 
 ## **📚 Mapa dos 20 Módulos do CEH**
 

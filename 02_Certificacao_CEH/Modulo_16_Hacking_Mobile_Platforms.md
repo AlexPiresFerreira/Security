@@ -22,12 +22,11 @@ data: 2026-12-08
 
 ```mermaid
 flowchart TD
-    A[Plataforma Movel Android / iOS] --&gt; B[Riscos do Dispositivo<br />Rooting / Jailbreak, OS Desatualizado, Perda/Roubo]
-    A --&gt; C[Riscos da Aplicacao<br />Armazenamento Inseguro, Comunicacao Sem TLS, Vazamento em Logs/Cache]
-    A --&gt; D[Riscos da Rede e Permissao<br />Permissoes Excessivas, Wi-Fi Inseguro, Apps Sideloaded]
-    B --&gt; E[Controles Corporativos<br />MDM / MAM / BYOD, Criptografia, Certificate Pinning]
-
-````
+    A["Plataforma Móvel Android / iOS"] --> B["Riscos do Dispositivo<br/>Rooting / Jailbreak, OS Desatualizado, Perda/Roubo"]
+    A --> C["Riscos da Aplicação<br/>Armazenamento Inseguro, Comunicação Sem TLS, Vazamento em Logs/Cache"]
+    A --> D["Riscos da Rede e Permissão<br/>Permissões Excessivas, Wi-Fi Inseguro, Apps Sideloaded"]
+    B --> E["Controles Corporativos<br/>MDM / MAM / BYOD, Criptografia, Certificate Pinning"]
+```
 
 ## **Conteúdo Consolidado**
 

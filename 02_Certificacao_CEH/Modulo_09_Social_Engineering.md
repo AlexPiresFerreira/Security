@@ -22,15 +22,14 @@ data: 2026-12-08
 
 ```mermaid
 flowchart LR
-    A[Pesquisa e OSINT sobre o Alvo<br />Perfis, cargos, parceiros, urgencia] --&gt; B[Construcao de Pretexto / Confianca<br />Autoridade, Urgencia, Escassez, Reciprocidade]
-    B --&gt; C[Abordagem<br />Phishing, Spear Phishing, Vishing, Smishing, Presencial]
-    C --&gt; D[Acao da Vitima<br />Credenciais, Clique, Malware, Acesso Fisico]
-
-````
+    A["Pesquisa e OSINT sobre o Alvo<br/>Perfis, cargos, parceiros, urgência"] --> B["Construção de Pretexto / Confiança<br/>Autoridade, Urgência, Escassez, Reciprocidade"]
+    B --> C["Abordagem<br/>Phishing, Spear Phishing, Vishing, Smishing, Presencial"]
+    C --> D["Ação da Vítima<br/>Credenciais, Clique, Malware, Acesso Físico"]
+```
 
 ## **Conteúdo Consolidado**
 
-- **Vetores de Ataque e Engenharia Humana:** ![[Firewalls_IDS_IPS_DoS_e_Engenharia_Social]]
+- **Vetores de Ataque e Engenharia Humana:** ![[OSINT_Google_Hacking_e_Redes_Sociais|OSINT]]
 
 > [!warning] Foco de Prova CEH
 

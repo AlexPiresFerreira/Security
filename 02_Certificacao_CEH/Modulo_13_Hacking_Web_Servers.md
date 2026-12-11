@@ -24,15 +24,14 @@ data: 2026-12-08
 
 ```mermaid
 flowchart LR
-    A[Reconhecimento do Servidor Web<br />Banner, Headers, Metodos HTTP, Portas 80/443/8080] --&gt; B[Mapeamento e Descoberta<br />Diretorios, Virtual Hosts, Arquivos Expostos]
-    B --&gt; C[Vetores contra Servidores Web<br />Path Traversal, Misconfiguration, Credenciais Fracas, DoS]
-    C --&gt; D[Hardening e Contramedidas<br />Least Privilege, Patches, WAF, Desabilitar Metodos Inseguros]
-
-````
+    A["Reconhecimento do Servidor Web<br/>Banner, Headers, Métodos HTTP, Portas 80/443/8080"] --> B["Mapeamento e Descoberta<br/>Diretórios, Virtual Hosts, Arquivos Expostos"]
+    B --> C["Vetores contra Servidores Web<br/>Path Traversal, Misconfiguration, Credenciais Fracas, DoS"]
+    C --> D["Hardening e Contramedidas<br/>Least Privilege, Patches, WAF, Desabilitar Métodos Inseguros"]
+```
 
 ## **Conteúdo Consolidado**
 
-- **Estrutura de URL e Códigos de Status HTTP:** ![[URL_HTTP_Status_Codes_e_Session_Hijacking]]
+- **Estrutura de URL e Códigos de Status HTTP:** ![[HTTP_Status_Codes_e_Anatomia_URL]]
 - **Ataques Web e Configuração de Servidores:** ![[OWASP_Top_10_e_Ataques_Web]]
 
 > [!warning] Foco de Prova CEH

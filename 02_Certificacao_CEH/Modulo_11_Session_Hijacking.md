@@ -22,15 +22,16 @@ data: 2026-12-08
 
 ```mermaid
 flowchart LR
-    A[Autenticacao Legitima] --&gt; B[Emissao de Session ID / Token<br />Cookie ou Parametro]
-    B --&gt; C[Captura ou Predicao do Token<br />Sniffing, XSS, Session Fixation, Predicao]
-    C --&gt; D[Sequestro da Sessao<br />Acesso Como Usuario Autenticado]
-
-````
+    A["Autenticação Legítima"] --> B["Emissão de Session ID / Token<br/>Cookie ou Parâmetro"]
+    B --> C["Captura ou Predição do Token<br/>Sniffing, XSS, Session Fixation, Predição"]
+    C --> D["Sequestro da Sessão<br/>Acesso Como Usuário Autenticado"]
+```
 
 ## **Conteúdo Consolidado**
 
-- **Estrutura Web, Códigos HTTP e Sequestro de Sessão:** ![[URL_HTTP_Status_Codes_e_Session_Hijacking]]
+- **Estrutura Web, Códigos HTTP e Sequestro de Sessão:** ![[HTTP_Status_Codes_e_Anatomia_URL|HTTP Status Codes]]
+![[Web_Servers_Session_Hijacking_e_WAF]]
+
 
 > [!warning] Foco de Prova CEH
 

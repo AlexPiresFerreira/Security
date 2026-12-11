@@ -24,18 +24,17 @@ data: 2026-12-08
 
 ```mermaid
 flowchart TD
-    A[Trafego Malicioso / Sondagem] --&gt; B{Controles de Deteccao e Bloqueio}
-    B --&gt; C[Firewall<br />Packet Filter, Stateful, Proxy/Application, NGFW]
-    B --&gt; D[IDS vs. IPS<br />IDS: Detecta e Alerta<br />IPS: Em Linha, Bloqueia/Previne]
-    B --&gt; E[Honeypot / Honeynet<br />Engodo para Atrair, Observar e Retardar]
-
-````
+    A["Tráfego Malicioso / Sondagem"] --> B{"Controles de Detecção e Bloqueio"}
+    B --> C["Firewall<br/>Packet Filter, Stateful, Proxy/Application, NGFW"]
+    B --> D["IDS vs. IPS<br/>IDS: Detecta e Alerta<br/>IPS: Em Linha, Bloqueia/Previne"]
+    B --> E["Honeypot / Honeynet<br/>Engodo para Atrair, Observar e Retardar"]
+```
 
 ## **Conteúdo Consolidado**
 
 - **Controles de Acesso, Firewalls e IDS/IPS:** ![[Firewalls_IDS_IPS_DoS_e_Engenharia_Social]]
 - **Camadas e Defesa em Profundidade:** ![[Defesa_em_Profundidade_e_Compliance]]
-- **Parâmetros de Varredura e Evasão:** ![[Port_Scanning_Nmap_e_NSE]]
+- **Parâmetros de Varredura e Evasão:** ![[Nmap_e_NSE_Scripting_Engine|Nmap]]
 
 > [!warning] Foco de Prova CEH
 

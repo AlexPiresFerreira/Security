@@ -24,15 +24,14 @@ data: 2026-12-08
 
 ```mermaid
 flowchart LR
-    A[OSINT e Buscas Web<br />Google Dorks / Redes Sociais] --&gt; B[Footprinting de Dominio e DNS<br />WHOIS, A, AAAA, MX, NS, TXT, PTR, AXFR]
-    B --&gt; C[Footprinting de Rede e Email<br />Blocos IP, ASN, Cabecalhos de E-mail]
-    C --&gt; D[Mapeamento da Superficie de Ataque<br />Subdominios, Tecnologias e Exposicoes]
-
-````
+    A["OSINT e Buscas Web<br/>Google Dorks / Redes Sociais"] --> B["Footprinting de Domínio e DNS<br/>WHOIS, A, AAAA, MX, NS, TXT, PTR, AXFR"]
+    B --> C["Footprinting de Rede e E-mail<br/>Blocos IP, ASN, Cabeçalhos de E-mail"]
+    C --> D["Mapeamento da Superfície de Ataque<br/>Subdomínios, Tecnologias e Exposições"]
+```
 
 ## **Conteúdo Consolidado**
 
-- **Coleta Passiva, Dorks, Redes Sociais e DNS:** ![[OSINT_Footprinting_Google_Hacking_e_DNS]]
+- **Coleta Passiva, Dorks, Redes Sociais e DNS:** ![[OSINT_Google_Hacking_e_Redes_Sociais]]
 
 > [!warning] Foco de Prova CEH
 

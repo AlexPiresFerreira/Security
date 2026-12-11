@@ -20,21 +20,19 @@ data: 2026-12-08
 ---
 
 # Módulo 04 — Enumeration
-
 ```mermaid
 flowchart LR
-    A[Portas Abertas Identificadas] --&gt; B{Servico Alvo}
-    B --&gt;|139 / 445| C[NetBIOS / SMB<br />Usuarios, Shares, Null Session]
-    B --&gt;|161 / 162| D[SNMP<br />Community Strings public/private, MIB]
-    B --&gt;|389 / 636| E[LDAP / LDAPS<br />Estrutura AD, Objetos, Atributos]
-    B --&gt;|53| F[DNS<br />Registros, Subdominios, Zone Transfer]
-    B --&gt;|25 / 110 / 143| G[SMTP / POP3 / IMAP<br />VRFY / EXPN / RCPT TO]
-
-````
+    A["Portas Abertas Identificadas"] --> B{"Serviço Alvo"}
+    B -->|"139 / 445"| C["NetBIOS / SMB<br/>Usuários, Shares, Null Session"]
+    B -->|"161 / 162"| D["SNMP<br/>Community Strings public/private, MIB"]
+    B -->|"389 / 636"| E["LDAP / LDAPS<br/>Estrutura AD, Objetos, Atributos"]
+    B -->|"53"| F["DNS<br/>Registros, Subdomínios, Zone Transfer"]
+    B -->|"25 / 110 / 143"| G["SMTP / POP3 / IMAP<br/>VRFY / EXPN / RCPT TO"]
+```
 
 ## **Conteúdo Consolidado**
 
-- **Scripts NSE e Enumeração de Serviços:** ![[Port_Scanning_Nmap_e_NSE]]
+- **Scripts NSE e Enumeração de Serviços:** ![[Nmap_e_NSE_Scripting_Engine|Nmap]]
 - **Estrutura de Diretório e Controles Active Directory:** ![[Active_Directory_e_Kerberos]]
 
 > [!warning] Foco de Prova CEH

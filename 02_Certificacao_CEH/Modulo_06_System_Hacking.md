@@ -25,11 +25,10 @@ data: 2026-12-08
 
 ```mermaid
 flowchart TD
-    A[Gaining Access<br />Exploitacao / Quebra de Credenciais] --&gt; B[Escalating Privileges<br />PrivEsc Local / Dominio]
-    B --&gt; C[Maintaining Access<br />Backdoors / Rootkits / Persistencia]
-    C --&gt; D[Clearing Tracks<br />Limpeza de Logs / Timestomping / Artefatos]
-
-````
+    A["Gaining Access<br/>Exploração / Quebra de Credenciais"] --> B["Escalating Privileges<br/>PrivEsc Local / Domínio"]
+    B --> C["Maintaining Access<br/>Backdoors / Rootkits / Persistência"]
+    C --> D["Clearing Tracks<br/>Limpeza de Logs / Timestomping / Artefatos"]
+```
 
 ## **Conteúdo Consolidado**
 
