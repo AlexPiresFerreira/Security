@@ -20,3 +20,12 @@ data: 2026-12-08
 # EHE
 
 
+### Shell reverso 
+
+- REVERse shell powershell oneline
+	- nc -vnlp <porta>
+- cert
+- testphp.vulnweb.com
+
+[PERITOCIBERNETICO.COM.BR](https://peritocibernetico.com.br/)
+[capec.mitre.com](https://capec.mitre.org/)

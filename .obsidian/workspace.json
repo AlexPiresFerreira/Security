@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "hacktivis",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -197,8 +197,11 @@
   },
   "active": "c3e457e25977932c",
   "lastOpenFiles": [
-    "00_Archive/00_Arquivo_Morto_Notas_Brutas.md",
+    "03_Conhecimento/01_Governanca_Compliance_e_Metodologias/Metodologias_Pentest_e_Ethical_Hacking.md",
     "00_Inbox/00_Caixa_de_Entrada.md",
+    "03_Conhecimento/05_Sistemas_Infraestrutura_e_Redes_Avancadas/Linux_Bash_Scripting_e_Malwares.md",
+    "02_Certificacao_CEH/Modulo_10_Denial_of_Service.md",
+    "00_Archive/00_Arquivo_Morto_Notas_Brutas.md",
     "02_Certificacao_CEH/00_CEH_Master_Index.md",
     "03_Conhecimento/04_Web_App_Pentest_e_APIs/HTTP_Status_Codes_e_Anatomia_URL.md",
     "02_Certificacao_CEH/Modulo_13_Hacking_Web_Servers.md",
@@ -214,7 +217,6 @@
     "02_Certificacao_CEH/Modulo_12_Evading_IDS_Firewalls_e_Honeypots.md",
     "02_Certificacao_CEH/Modulo_11_Session_Hijacking.md",
     "URL_HTTP_Status_Codes_e_Session_Hijacking.md",
-    "02_Certificacao_CEH/Modulo_10_Denial_of_Service.md",
     "02_Certificacao_CEH/Modulo_09_Social_Engineering.md",
     "02_Certificacao_CEH/Modulo_08_Sniffing.md",
     "02_Certificacao_CEH/Modulo_07_Malware_Threats.md",
@@ -222,8 +224,6 @@
     "02_Certificacao_CEH/Modulo_05_Analise_de_Vulnerabilidades.md",
     "02_Certificacao_CEH/Modulo_04_Enumeracao.md",
     "02_Certificacao_CEH/Modulo_03_Scanning_de_Redes.md",
-    "02_Certificacao_CEH/Modulo_02_Footprinting_e_Reconhecimento.md",
-    "02_Certificacao_CEH/Modulo_01_Introducao_ao_Ethical_Hacking.md",
     "03_Conhecimento/06_Ferramentas_Ofensivas_IR_e_Labs",
     "03_Conhecimento/05_Sistemas_Infraestrutura_e_Redes_Avancadas",
     "03_Conhecimento/04_Web_App_Pentest_e_APIs",
