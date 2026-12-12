@@ -39,4 +39,8 @@ RFI
 Parameter Tamperin ou IDOR
 ataque de repei 
 
+low-hang-fruint
+
+responder 
+john 
 
