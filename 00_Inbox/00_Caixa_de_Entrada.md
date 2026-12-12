@@ -44,3 +44,5 @@ low-hang-fruint
 responder 
 john 
 
+grep $(echo -n <user> | md5sum |  cut -d " " -f1) <arquivo>
+
