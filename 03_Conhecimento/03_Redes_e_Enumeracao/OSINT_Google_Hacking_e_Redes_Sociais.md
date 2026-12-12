@@ -99,6 +99,8 @@ Uso de operadores avançados do Google para localizar arquivos sensíveis, diret
 |`"` / `+` / `-`|Termo exato / incluir termo / excluir termo|
 |`AROUND(n)`|Termos próximos entre si com distância de até `n` palavras|
 
+[exploit-db.com/google-hacking-database](https://www.exploit-db.com/google-hacking-database)
+
 ### **3.2 Exemplos Práticos**
 
 ```
