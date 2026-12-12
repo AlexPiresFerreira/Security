@@ -30,6 +30,7 @@ data: 2026-12-08
 [PERITOCIBERNETICO.COM.BR](https://peritocibernetico.com.br/)
 [capec.mitre.com](https://capec.mitre.org/)
 https://www.mscs.dal.ca/~selinger/md5collision/
+[lolbas-project](https://lolbas-project.github.io/)
 
 # Tecnicas 
 
