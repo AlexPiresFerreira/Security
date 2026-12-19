@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "google",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -195,15 +195,15 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "c3e457e25977932c",
+  "active": "45756af9d66e8685",
   "lastOpenFiles": [
+    "00_Archive/00_Arquivo_Morto_Notas_Brutas.md",
+    "00_Inbox/00_Caixa_de_Entrada.md",
     "03_Conhecimento/03_Redes_e_Enumeracao/OSINT_Google_Hacking_e_Redes_Sociais.md",
     "02_Certificacao_CEH/Modulo_02_Footprinting_e_Reconhecimento.md",
-    "00_Inbox/00_Caixa_de_Entrada.md",
     "03_Conhecimento/01_Governanca_Compliance_e_Metodologias/Metodologias_Pentest_e_Ethical_Hacking.md",
     "03_Conhecimento/05_Sistemas_Infraestrutura_e_Redes_Avancadas/Linux_Bash_Scripting_e_Malwares.md",
     "02_Certificacao_CEH/Modulo_10_Denial_of_Service.md",
-    "00_Archive/00_Arquivo_Morto_Notas_Brutas.md",
     "02_Certificacao_CEH/00_CEH_Master_Index.md",
     "03_Conhecimento/04_Web_App_Pentest_e_APIs/HTTP_Status_Codes_e_Anatomia_URL.md",
     "02_Certificacao_CEH/Modulo_13_Hacking_Web_Servers.md",
