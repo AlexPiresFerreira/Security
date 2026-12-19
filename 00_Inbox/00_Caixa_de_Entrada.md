@@ -47,3 +47,5 @@ john
 grep $(echo -n <user> | md5sum |  cut -d " " -f1) <arquivo>
 
 www.offsec.com/metasploit-unleashed
+horusec.io/site
+owasp.org
