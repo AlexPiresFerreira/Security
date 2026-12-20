@@ -138,3 +138,45 @@ adb
 - Metasploit
 - PRTG
 - ![[Pasted image 20261220094016.png]]
+- ![[Pasted image 20261220100236.png]]
+- Unicornscan
+- ![[Pasted image 20261220101411.png]]
+
+# Modulo 4
+
+- Enumeração
+- NetBIOS
+- ![[Pasted image 20261220103219.png]]
+- SNMP
+- LDAP
+- NTP
+- NFS
+- SMTP
+	- ![[Pasted image 20261220104638.png]]
+	- ![[Pasted image 20261220104702.png]]
+	- ![[Pasted image 20261220104738.png]]
+- DNS (Transferencia de zona)
+	- ![[Pasted image 20261220104935.png]]
+	- ![[Pasted image 20261220105027.png]]
+	- ![[Pasted image 20261220105045.png]]
+	- ![[Pasted image 20261220105058.png]]
+- IPsec, VoIP, RPC, Unix/Linux, Telnet, FTP, TFTP, SMB, IPv6 e BGP
+
+# Modulo 5
+
+- Avaliação de Vulnerabilidade
+- CVE Details
+- NIST
+- ![[Pasted image 20261220110900.png]]
+- ![[Pasted image 20261220110942.png]]
+- ![[Pasted image 20261220111150.png]]
+- ![[Pasted image 20261220111227.png]]
+- ![[Pasted image 20261220111615.png]]
+
+# Modulo 6
+
+- Ferramentas 
+- Microsoft Auth
+	- SAM
+	- NTLM
+	- Kerberos
