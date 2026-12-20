@@ -118,4 +118,23 @@ adb
 - archive.org
 - RDAP
 - ![[Pasted image 20261220091130.png]]
-- 
+- Maltego
+- Recon-ng
+- FOCA
+- OSRFramework
+- OSINTFramework
+
+# Modulo 3
+
+- Scanning
+	- Hosts ativos 
+	- Serviços
+- TCP
+	- TCP Flags
+	- ![[Pasted image 20261220093542.png]]
+- Nmap
+- Hping3
+	- ![[Pasted image 20261220093857.png]]
+- Metasploit
+- PRTG
+- ![[Pasted image 20261220094016.png]]
