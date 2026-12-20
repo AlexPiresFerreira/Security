@@ -178,5 +178,34 @@ adb
 - Ferramentas 
 - Microsoft Auth
 	- SAM
+		- ![[Pasted image 20261220130050.png]]
 	- NTLM
+		- ![[Pasted image 20261220130104.png]]
 	- Kerberos
+		- ![[Pasted image 20261220130136.png]]
+	- Password Chacking
+		- ![[Pasted image 20261220130322.png]]
+		- ![[Pasted image 20261220130408.png]]
+		- ![[Pasted image 20261220130441.png]]
+		- ![[Pasted image 20261220130558.png]]
+		- ![[Pasted image 20261220130610.png]]
+		- ![[Pasted image 20261220130820.png]]
+		- ![[Pasted image 20261220131057.png]]
+		- ![[Pasted image 20261220131128.png]]
+		- ![[Pasted image 20261220131223.png]]
+		- ![[Pasted image 20261220131240.png]]
+		- ![[Pasted image 20261220131253.png]]
+		- ![[Pasted image 20261220131351.png]]
+		- ![[Pasted image 20261220131426.png]]
+		- ![[Pasted image 20261220131447.png]]
+		- ![[Pasted image 20261220131458.png]]
+		- ![[Pasted image 20261220131508.png]]
+		- ![[Pasted image 20261220131523.png]]
+		- ![[Pasted image 20261220131534.png]]
+			- ophcrack.source
+		- ![[Pasted image 20261220131605.png]]
+		- ![[Pasted image 20261220132238.png]]
+		- ![[Pasted image 20261220132504.png]]
+		- ![[Pasted image 20261220133405.png]]
+		- ![[Pasted image 20261220133418.png]]
+		- ![[Pasted image 20261220133441.png]]
