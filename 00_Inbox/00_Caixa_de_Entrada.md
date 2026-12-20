@@ -56,3 +56,66 @@ mobsf.live
 phoneSploit
 adb
 
+-------------------------------------
+
+# Modulo 1
+
+- Pilar da segurança
+	- https://segura.security/pt-br/post/os-pilares-da-seguranca-da-informacao/
+- ![[Pasted image 20261220075937.png]]
+- ![[Pasted image 20261220075956.png]]
+- ![[Pasted image 20261220080044.png]]
+- Kill Chain
+- TTPs
+- Mitre Att&ck
+- Diamond Model of intrusion Analysis
+- Classi do harcker
+	- ![[Pasted image 20261220080729.png]]
+	- ![[Pasted image 20261220081036.png]]
+- Hacking
+- Ethical Hacking
+	- Scope
+	- Limitations
+- ![[Pasted image 20261220082624.png]]
+- Defesa em profundidade
+- Risk
+	- ![[Pasted image 20261220082757.png]]
+	- ![[Pasted image 20261220082817.png]]
+- Cyber Threat Intelligence
+	- Strategic
+	- Tactical
+	- Operational
+	- Technical
+	- ![[Pasted image 20261220083010.png]]
+	- ![[Pasted image 20261220083047.png]]
+- Incident 
+	- ![[Pasted image 20261220083111.png]]
+- ![[Pasted image 20261220083137.png]]
+- PCI DSS
+	- ![[Pasted image 20261220083314.png]]
+- ISO/IEC 27001:2013
+- HIPAA
+- SOX(Sarbanes Oxley Act)
+- DMCA
+- FISMA
+- GDPR
+- DPA
+- ![[Pasted image 20261220083709.png]]
+- ![[Pasted image 20261220083719.png]]
+
+# Modulo 2
+
+- Footprinting
+	- Passive
+	- Active
+- ![[Pasted image 20261220084021.png]]
+- **Google Dorking** (ou **Google Hacking**)
+	- ![[Pasted image 20261220085229.png]]
+	- ![[Pasted image 20261220085342.png]]
+- ![[Pasted image 20261220085406.png]]
+- sitereport.netcraft.com
+- ![[Pasted image 20261220085910.png]]
+- archive.org
+- RDAP
+- ![[Pasted image 20261220091130.png]]
+- 
