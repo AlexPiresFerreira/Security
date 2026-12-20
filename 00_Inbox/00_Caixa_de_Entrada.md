@@ -209,3 +209,49 @@ adb
 		- ![[Pasted image 20261220133405.png]]
 		- ![[Pasted image 20261220133418.png]]
 		- ![[Pasted image 20261220133441.png]]
+	- Técnicas de Escalonamento de Privilégios
+		- ![[Pasted image 20261220152436.png]]
+		- ![[Pasted image 20261220152502.png]]
+		- ![[Pasted image 20261220152523.png]]
+		- ![[Pasted image 20261220152538.png]]
+		- ![[Pasted image 20261220152546.png]]
+		- ![[Pasted image 20261220152614.png]]
+		- ![[Pasted image 20261220152640.png]]
+		- ![[Pasted image 20261220152732.png]]
+		- ![[Pasted image 20261220152747.png]]
+		- ![[Pasted image 20261220152757.png]]
+		- ![[Pasted image 20261220152831.png]]
+		- ![[Pasted image 20261220152900.png]]
+		- ![[Pasted image 20261220152917.png]]
+		- ![[Pasted image 20261220153038.png]]
+		- ![[Pasted image 20261220153056.png]]
+		- ![[Pasted image 20261220153104.png]]
+		- ![[Pasted image 20261220153143.png]]
+		- ![[Pasted image 20261220153210.png]]
+		- ![[Pasted image 20261220153237.png]]
+		- ![[Pasted image 20261220153444.png]]
+		- hostnamectl
+		- lsb_release -a
+		- sudo --version
+		- env
+		- find /etc/ -perm -2 -type f 2>/dev/null
+		- ![[Pasted image 20261220153952.png]]
+		- ![[Pasted image 20261220154119.png]]
+		- ![[Pasted image 20261220154236.png]]
+		- ![[Pasted image 20261220154248.png]]
+	- Ocultar programas maliciosos
+		- ![[Pasted image 20261220154413.png]]
+		- Spyware
+		- Rootkits
+		- NTFS Data Stream
+		- Steganography
+			- ![[Pasted image 20261220155810.png]]
+			- steganalysis
+				- ![[Pasted image 20261220155951.png]]
+	- Manter persistência
+		- ![[Pasted image 20261220160520.png]]
+		- ![[Pasted image 20261220160844.png]]
+		- ![[Pasted image 20261220160912.png]]
+
+# Modulo 7
+
