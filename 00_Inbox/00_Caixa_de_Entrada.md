@@ -421,4 +421,41 @@ adb
 - lbd
 - wafwoff
 - ![[Pasted image 20261221115228.png]]
+
+# Modulo 14
+
+- Web Applications
+- SOAP, UDDI, WSDL e REST
+- ![[Pasted image 20261221134204.png]]
+- ![[Pasted image 20261221135456.png]]
+- Watering Hole Attack
+- CSRF Attack
+- Cookie/Session Poisoning
+- Web Service attack
+- Web Service Footprinting Attack
+- Web Service XML Poisoning
+- Hidden Field Manipulation
+- Web-based Timing Attack
+- MarioNet Attack
+- Clickjacking Attack
+- DNS Rebinding Attack
+- Same-site attack
+- Pass-the-cookie Attack
+- msfvenom
+- ![[Pasted image 20261221142244.png]]
+- ![[Pasted image 20261221142303.png]]
+- ![[Pasted image 20261221142318.png]]
+- dig
+- ![[Pasted image 20261221142452.png]]
+- Estenxão - Wappalyzert
+- ![[Pasted image 20261221142937.png]]
+- ![[Pasted image 20261221143249.png]]
+- ![[Pasted image 20261221144748.png]]
+- API
+	- ![[Pasted image 20261221144910.png]]
+	- ![[Pasted image 20261221145228.png]]
+	- ![[Pasted image 20261221145506.png]]
+- Webhooks
+	- ![[Pasted image 20261221145006.png]]
+- ![[Pasted image 20261221150934.png]]
 - 
