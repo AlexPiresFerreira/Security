@@ -255,3 +255,86 @@ adb
 
 # Modulo 7
 
+- Malware
+- ![[Pasted image 20261221065551.png]]
+- ![[Pasted image 20261221065711.png]]
+- ![[Pasted image 20261221065827.png]]
+- ![[Pasted image 20261221065931.png]]
+- Adware
+- APT
+	- ![[Pasted image 20261221070248.png]]
+- Trojan
+	- ![[Pasted image 20261221070559.png]]
+- Virus
+	- ![[Pasted image 20261221071212.png]]
+	- ![[Pasted image 20261221071335.png]]
+	- Ransomware
+		- ![[Pasted image 20261221071440.png]]
+		- ![[Pasted image 20261221071449.png]]
+	- Worms
+- Malware Fileless
+	- ![[Pasted image 20261221071749.png]]
+	- ![[Pasted image 20261221072514.png]]
+- Análise de Malware
+	- ![[Pasted image 20261221072647.png]]
+	- ![[Pasted image 20261221073604.png]]
+
+# Modulo 8
+
+- Sniffing
+- ![[Pasted image 20261221075639.png]]
+- Wiretapping
+- MAC Flooding
+	- macof
+- DHCP Starvation Attack
+	- Yersinia
+- Rogue DHCP Server
+- DHCP snooping
+- ARP Spoofing Attack
+- ARP Poisoning
+- MAC Spoofing Attack
+- IRDP  Spoofing
+- VLAN Hopping
+- STP Attack
+- DNS Poisoning
+- DNS Spoofing
+- DNS cache Poisoning
+
+# Modulo 8
+
+- Engenharia Social
+	- Humana 
+		- Impersonation
+		- Vishing
+		- Eavesdropping
+		- Shoulder Surfing
+		- Dumpster Diving
+		- Reserse Social Engineering
+		- Piggybacking
+		- Tailgating
+		- Diversion Theft
+		- Honey Trap
+		- Baiting
+		- Quid Pro Quo
+		- Elicitation
+	- Computador
+		- Pop-Up Windows
+		- Hoax Letters
+		- Chain Letters
+		- Instant Chat Messenger
+		- Spam E-mail
+		- Scareware
+		- Spear Phishing
+		- Whaling
+		- Pharming
+		- Spemming
+		- Smishing
+		- zphisher (GIT)
+		- setoolkit (Ferramenta)
+	- Insider attack
+		- Malicious
+		- Negligent
+		- Profissional
+		- Comprometido 
+		- Accidental
+		- 
