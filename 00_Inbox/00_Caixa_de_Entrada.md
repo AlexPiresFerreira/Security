@@ -393,3 +393,32 @@ adb
 
 # Modulo 13
 
+- Servidor Web
+- ![[Pasted image 20261221111721.png]]
+- ![[Pasted image 20261221111818.png]]
+- DNS server Hijacking
+- DNS Amplification Attack
+- Directory Traversal Attack
+- Website Defacement
+- Web Server Misconfiguration
+- HTTP Response-Spliting Attack
+- Web Cache Poisoning Attack
+- SSH Brute Force 
+- Web Server Password Cracking
+- Other Web Server Attack
+	- ![[Pasted image 20261221112542.png]]
+- ![[Pasted image 20261221112619.png]]
+- robots.txt
+- sitemap.xml
+- ![[Pasted image 20261221112933.png]]
+- nikto (Ferramenta)
+- dirb (Ferramenta)
+- CURL -I <site> (Ferramenta)
+- GET /HTTP/1.0
+- nc <site> 
+- whatweb
+- OWASP ZAP
+- lbd
+- wafwoff
+- ![[Pasted image 20261221115228.png]]
+- 
