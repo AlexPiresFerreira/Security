@@ -9,8 +9,8 @@ categoria: Fluxo de Trabalho
 data: 2026-12-08
 TQ_explain:
 TQ_extra_instructions:
-TQ_short_mode:
-TQ_show_backlink:
+TQ_short_mode: false
+TQ_show_backlink: false
 TQ_show_cancelled_date:
 TQ_show_created_date:
 TQ_show_depends_on:
@@ -36,6 +36,16 @@ TQ_show_urgency:
 > Esta pasta recebe anotações rápidas de aulas, dumps temporários de comandos durante laboratórios e recortes ainda não processados.
 > **Status atual:** ✅ Todas as notas anteriores (`Inbox.md`, `Geral.md`, resumos `0101` a `0107` e notas soltas) já foram 100% processadas, desduplicadas e integradas nas pastas temáticas permanentes!
 
+https://www.hacksplaining.com/app/home
+https://revistaes.com.br/
+https://thehackernews.com/
+https://cryptohack.org/courses/
+https://www.cisoadvisor.com.br/
+https://protocol-explorer-alpha.vercel.app/
+https://www.youtube.com/playlist?list=PLsa3hBEdOOQVoVT6YC7LImvoi5Sq_AQtF
+https://www.exploit-db.com/google-hacking-database
+https://captainverify.com/pt/mail-tester.html
+https://capec.mitre.org/
 
 =================================
 # EHE
