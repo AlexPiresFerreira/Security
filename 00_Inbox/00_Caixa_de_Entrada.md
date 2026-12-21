@@ -300,7 +300,7 @@ adb
 - DNS Spoofing
 - DNS cache Poisoning
 
-# Modulo 8
+# Modulo 9
 
 - Engenharia Social
 	- Humana 
@@ -337,4 +337,59 @@ adb
 		- Profissional
 		- Comprometido 
 		- Accidental
-		- 
+
+# Modulo 10
+
+- DoS/DDoS
+- Botnets
+	- ![[Pasted image 20261221092200.png]]
+	- ![[Pasted image 20261221092233.png]]
+- ![[Pasted image 20261221092325.png]]
+- UDP Flood Attack
+- ICMP Flood Attack
+- Ping of Death 
+- Smurf Attack
+- Pulse Wave 
+- Zero-Day DDoS Attack
+- SYN Flood Attack
+- Fragmentation Flood
+- Spoofed Session Flood Attack
+- HTTP GET/POST
+- Slowloris Attacks
+- UDP Application Layer Flood
+- Multi-Vector Attack
+- Peer-to-Peer 
+- Permanent Denial-of-Service Attack
+- TCP SACK Panic Attack
+- Distributed Reflection DoS(DRDoS) Attack
+
+# Modulo 11
+
+- Session Hijacking
+- ![[Pasted image 20261221094745.png]]
+- ![[Pasted image 20261221094927.png]]
+- ![[Pasted image 20261221095705.png]]
+- bettercap (ferramenta)
+- ![[Pasted image 20261221100945.png]]
+- ![[Pasted image 20261221101219.png]]
+- ![[Pasted image 20261221101358.png]]
+-
+
+# Modulo 12
+
+- IDS
+	- ![[Pasted image 20261221101808.png]]
+	- Snort
+	- ![[Pasted image 20261221102510.png]]
+- IPS
+	- 
+- Firewall
+	- ![[Pasted image 20261221101941.png]]
+	- ![[Pasted image 20261221103807.png]]
+- Honeypot
+	- t-pot
+- YARA Rules
+- ![[Pasted image 20261221104616.png]]
+
+# Modulo 13
+
