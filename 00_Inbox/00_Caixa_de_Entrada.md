@@ -458,4 +458,38 @@ adb
 - Webhooks
 	- ![[Pasted image 20261221145006.png]]
 - ![[Pasted image 20261221150934.png]]
+
+# Modulo 15
+
+- SQL Injection
+- ![[Pasted image 20261221155124.png]]
+- ![[Pasted image 20261221155404.png]]
+- ![[Pasted image 20261221155920.png]]
+- ![[Pasted image 20261221160319.png]]
+- ![[Pasted image 20261221160612.png]]
+- ![[Pasted image 20261221160728.png]]
+- ![[Pasted image 20261221160742.png]]
+- ![[Pasted image 20261221160840.png]]
+- ![[Pasted image 20261221160946.png]]
+- ![[Pasted image 20261221161019.png]]
+- ![[Pasted image 20261221161051.png]]
+- ![[Pasted image 20261221161111.png]]
+- ![[Pasted image 20261221161120.png]]
+- ![[Pasted image 20261221161135.png]]
+- ![[Pasted image 20261221162408.png]]
+- ![[Pasted image 20261221162422.png]]
+- ![[Pasted image 20261221162516.png]]
+- ![[Pasted image 20261221162559.png]]
+- ![[Pasted image 20261221162637.png]]
+- ![[Pasted image 20261221162742.png]]
+- ![[Pasted image 20261221162827.png]]
+- ![[Pasted image 20261221162846.png]]
+- ![[Pasted image 20261221162922.png]]
+- ![[Pasted image 20261221162939.png]]
+- ![[Pasted image 20261221162955.png]]
+- ![[Pasted image 20261221163014.png]]
+- ![[Pasted image 20261221163035.png]]
+- ![[Pasted image 20261221163052.png]]
+- ![[Pasted image 20261221163142.png]]
+- sqlmap
 - 
