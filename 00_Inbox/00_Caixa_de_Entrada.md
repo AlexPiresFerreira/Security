@@ -7,6 +7,27 @@ aliases:
   - Caixa de Entrada
 categoria: Fluxo de Trabalho
 data: 2026-12-08
+TQ_explain:
+TQ_extra_instructions:
+TQ_short_mode:
+TQ_show_backlink:
+TQ_show_cancelled_date:
+TQ_show_created_date:
+TQ_show_depends_on:
+TQ_show_done_date:
+TQ_show_due_date:
+TQ_show_edit_button:
+TQ_show_id:
+TQ_show_on_completion:
+TQ_show_postpone_button:
+TQ_show_priority:
+TQ_show_recurrence_rule:
+TQ_show_scheduled_date:
+TQ_show_start_date:
+TQ_show_tags:
+TQ_show_task_count:
+TQ_show_tree:
+TQ_show_urgency:
 ---
 
 # 📥 00. Caixa de Entrada (Inbox)
@@ -487,9 +508,26 @@ adb
 - ![[Pasted image 20261221162922.png]]
 - ![[Pasted image 20261221162939.png]]
 - ![[Pasted image 20261221162955.png]]
-- ![[Pasted image 20261221163014.png]]
+- ![[Pasted image 20261221173709.png]]
 - ![[Pasted image 20261221163035.png]]
 - ![[Pasted image 20261221163052.png]]
 - ![[Pasted image 20261221163142.png]]
 - sqlmap
-- 
+- ![[Pasted image 20261221172328.png]]
+- ![[Pasted image 20261221172727.png]]
+- ![[Pasted image 20261221172815.png]]
+- ![[Pasted image 20261221172916.png]]
+- ![[Pasted image 20261221173038.png]]
+- ![[Pasted image 20261221173045.png]]
+- ![[Pasted image 20261221173253.png]]
+- ![[Pasted image 20261221173304.png]]
+- ![[Pasted image 20261221173342.png]]
+- ![[Pasted image 20261221173356.png]]
+- ![[Pasted image 20261221173506.png]]
+- ![[Pasted image 20261221173539.png]]
+- ![[Pasted image 20261221173619.png]]
+- ![[Pasted image 20261221173630.png]]
+- ![[Pasted image 20261221173645.png]]
+- ![[Pasted image 20261221173709.png]]
+
+# Modulo 16
